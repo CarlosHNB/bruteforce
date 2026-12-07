@@ -23,7 +23,7 @@ Montei tudo no VirtualBox, com duas VMs numa rede host-only pra não ter risco n
 
 | Máquina | Função | IP (rede host-only) |
 |---|---|---|
-| Kali Linux 2024.3 | Máquina atacante | 192.168.56.101 |
+| Kali Linux 2026.3 | Máquina atacante | 192.168.56.101 |
 | Metasploitable2 | Alvo (FTP, SMB, DVWA rodando nela) | 192.168.56.102 |
 
 Passos de configuração da rede:
